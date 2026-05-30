@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <title>Student Portal</title>
+
+    <!-- Bootstrap -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css" />
+    <link rel="stylesheet" href="assets/css/templatemo-edu-meeting.css" />
+
+    <!-- GOOGLE FONT -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    /* =========================
+   STUDENT PORTAL
+========================= */
+
+    .student-portal {
+      width: 100%;
+      min-height: 100vh;
+
+      padding: 180px 0 100px;
+
+      background:
+        linear-gradient(rgba(15, 23, 43, 0.88), rgba(15, 23, 43, 0.94)),
+        url("assets/images/heading-bg.jpg");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* TITLE */
+
+    .portal-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .portal-title h1 {
+      font-size: 58px;
+      color: #fff;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .portal-title p {
+      color: #d1d5db;
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* LOGIN CARD */
+
+    .login-card {
+      max-width: 500px;
+      margin: auto;
+
+      background: rgba(161, 28, 28, 0.92);
+
+      padding: 45px;
+
+      border-radius: 25px;
+
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .login-card h2 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 30px;
+      font-size: 34px;
+    }
+
+    .input-box {
+      margin-bottom: 22px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      outline: none;
+      border-radius: 14px;
+      font-size: 16px;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 14px;
+      background: #111827;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 600;
+      transition: 0.4s;
+    }
+
+    .login-btn:hover {
+      background: #000;
+    }
+
+    /* DASHBOARD */
+
+    .dashboard {
+      margin-top: 90px;
+    }
+
+    .dashboard-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .dashboard-title h1 {
+      font-size: 42px;
+      color: #fff;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .stat-box {
+      background: #111827;
+      padding: 35px;
+      border-radius: 22px;
+      text-align: center;
+      transition: 0.4s;
+    }
+
+    .stat-box:hover {
+      transform: translateY(-8px);
+    }
+
+    .stat-box h2 {
+      color: #f5a425;
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box p {
+      color: #fff;
+    }
+
+    /* =========================
+   NEW DETAILS DESIGN
+========================= */
+
+    .extra-details {
+      margin-top: 80px;
+    }
+
+    .extra-title {
+      text-align: center;
+      color: #fff;
+      font-size: 42px;
+      margin-bottom: 40px;
+    }
+
+    .details-wrapper {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    /* PROFILE CARD */
+
+    .profile-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      border-radius: 25px;
+      padding: 35px 25px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 20px;
+      background: #111827;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+    }
+
+    .profile-card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .profile-card p {
+      font-size: 14px;
+      color: #d1d5db;
+      margin-bottom: 20px;
+    }
+
+    .status-badge {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #f5a425;
+      color: #111;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* DETAILS GRID */
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    /* INFO CARD */
+
+    .info-card {
+      background: rgba(17, 24, 39, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 22px;
+      border-radius: 18px;
+      transition: 0.3s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-6px);
+      background: rgba(17, 24, 39, 0.95);
+    }
+
+    .info-card span {
+      display: block;
+      color: #f5a425;
+      font-size: 13px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .info-card h4 {
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .info-card.highlight {
+      border: 1px solid #f5a425;
+      background: rgba(245, 164, 37, 0.08);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .details-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .portal-title h1 {
+        font-size: 40px;
+      }
+
+      .login-card {
+        padding: 35px 25px;
+      }
+    }
+  </style>
+
+  <body>
+    <!-- SUB HEADER -->
+
+    <div class="sub-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-sm-8"></div>
+
+          <div class="col-lg-4 col-sm-4">
+            <div class="right-icons">
+              <ul>
+                <li>
+                  <a href="#"><i class="fa fa-facebook"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa fa-linkedin"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header-area header-sticky">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="main-nav">
+              <a href="index.html" class="logo"> HEXAS BISHWANATH </a>
+
+              <ul class="nav">
+                <li>
+                  <a href="index.html">Home</a>
+                </li>
+                <li><a href="meetings.html">Meetings</a></li>
+                <li><a href="vacancies.html">Vacancies</a></li>
+                <li class="has-sub">
+                  <a href="javascript:void(0)">Pages</a>
+                  <ul class="sub-menu">
+                    <li><a href="meetings.html">Upcoming Meetings</a></li>
+                    <li><a href="meeting-details.html">Meeting Details</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html">Courses</a>
+                </li>
+                <li>
+                  <a href="index.html">Contact Us</a>
+                </li>
+                <li><a href="student.html"  class="active">Student Log in </a></li>
+              </ul>
+              <a class="menu-trigger">
+                <span>Menu</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="student-portal">
+      <div class="container">
+        <div class="portal-title">
+          <h1>Student Portal</h1>
+
+          <p>
+            Login to access your IELTS progress, attendance, mock tests and
+            course details.
+          </p>
+        </div>
+
+        <!-- LOGIN -->
+
+        <div class="login-card">
+          <h2>Student Login</h2>
+
+          <div class="input-box">
+            <input type="text" placeholder="Enter Email" />
+          </div>
+
+          <div class="input-box">
+            <input type="password" placeholder="Enter Password" />
+          </div>
+
+          <button class="login-btn">Login Now</button>
+        </div>
+
+        <!-- DASHBOARD -->
+
+        <div class="dashboard">
+          <div class="dashboard-title">
+            <h1>Student Dashboard</h1>
+          </div>
+
+          <div class="stats">
+            <div class="stat-box">
+              <h2>0</h2>
+              <p>Remaining Mock Tests</p>
+            </div>
+
+            <div class="stat-box">
+              <h2>0</h2>
+              <p>Partial Tests Left</p>
+            </div>
+
+            <div class="stat-box">
+              <h2>0</h2>
+              <p>Completed Exams</p>
+            </div>
+
+            <div class="stat-box">
+              <h2>0%</h2>
+              <p>Overall Progress</p>
+            </div>
+          </div>
+
+          <!-- EXTRA DETAILS -->
+
+          <div class="extra-details">
+            <h2 class="extra-title">Student Details</h2>
+
+            <div class="details-wrapper">
+              <!-- PROFILE -->
+              <div class="profile-card">
+                <div class="avatar">👨‍🎓</div>
+
+                <h3>Student Profile</h3>
+                <p>All academic information is displayed below</p>
+
+                <div class="status-badge">Active Student</div>
+              </div>
+
+              <!-- DETAILS -->
+              <div class="details-grid">
+                <div class="info-card">
+                  <span>Student Name</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Student ID</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Batch ID</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Email Address</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Phone Number</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Course Name</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Mock Tests Left</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Partial Tests Left</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card">
+                  <span>Attendance</span>
+                  <h4>None</h4>
+                </div>
+
+                <div class="info-card highlight">
+                  <span>Course Status</span>
+                  <h4>None</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/isotope.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/lightbox.js"></script>
+    <script src="assets/js/tabs.js"></script>
+    <script src="assets/js/video.js"></script>
+    <script src="assets/js/slick-slider.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script>
+        //according to loftblog tut
+        $('.nav li:first').addClass('active');
+
+        var showSection = function showSection(section, isAnimate) {
+          var
+          direction = section.replace(/#/, ''),
+          reqSection = $('.section').filter('[data-section="' + direction + '"]'),
+          reqSectionPos = reqSection.offset().top - 0;
+
+          if (isAnimate) {
+            $('body, html').animate({
+              scrollTop: reqSectionPos },
+            800);
+          } else {
+            $('body, html').scrollTop(reqSectionPos);
+          }
+
+        };
+
+        var checkSection = function checkSection() {
+          $('.section').each(function () {
+            var
+            $this = $(this),
+            topEdge = $this.offset().top - 80,
+            bottomEdge = topEdge + $this.height(),
+            wScroll = $(window).scrollTop();
+            if (topEdge < wScroll && bottomEdge > wScroll) {
+              var
+              currentId = $this.data('section'),
+              reqLink = $('a').filter('[href*=\\#' + currentId + ']');
+              reqLink.closest('li').addClass('active').
+              siblings().removeClass('active');
+            }
+          });
+        };
+
+        $('.main-menu, .responsive-menu, .scroll-to-section').on('click', 'a', function (e) {
+          e.preventDefault();
+          showSection($(this).attr('href'), true);
+        });
+
+        $(window).scroll(function () {
+          checkSection();
+        });
+    </script>
+</body>
+
+</body>
+</html>
